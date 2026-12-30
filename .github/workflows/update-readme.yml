@@ -7,6 +7,7 @@ on:
     paths:
       - "geojson/**"
       - "topojson/**"
+      - "state-list.json"
   workflow_dispatch:
 
 jobs:
@@ -19,6 +20,10 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: "22"
 
       - name: Set up Git user
         run: |
@@ -55,3 +60,11 @@ jobs:
           git add README.md
           git commit -m "chore: update CDN links with latest commit hash"
           git push
+
+      - name: Purge changed map files from jsDelivr @latest
+        if: github.event_name == 'push'
+        run: |
+          node scripts/purge-jsdelivr.mjs \
+            --repository "${{ github.repository }}" \
+            --before "${{ github.event.before }}" \
+            --after "${{ github.sha }}"
