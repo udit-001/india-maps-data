@@ -166,9 +166,9 @@ function renderStatusMarkdown(status) {
     }
     lines.push("");
     if (countRows.length > 5) {
-      lines.push(`Other ${countRows.length - 5} states: see \`district-status.json\`.`, "");
+      lines.push(`Other ${countRows.length - 5} states: see [district-status.json](district-status.json).`, "");
     } else {
-      lines.push("Full list: `district-status.json`.", "");
+      lines.push("Full list: [district-status.json](district-status.json).", "");
     }
   }
 
@@ -184,7 +184,7 @@ function renderStatusMarkdown(status) {
       }
     }
     lines.push("");
-    lines.push(`All affected states: \`district-status.json\`.`, "");
+    lines.push(`All affected states: [district-status.json](district-status.json).`, "");
   }
 
   if (!status.state_list.match) {
