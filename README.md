@@ -54,13 +54,13 @@ In the sections below, you'll find direct CDN links to both TopoJSON and GeoJSON
 | State                                       | TopoJSON | GeoJSON |
 |---------------------------------------------|----------|---------|
 | Andaman and Nicobar Islands                | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/andaman-and-nicobar-islands.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/andaman-and-nicobar-islands.geojson) |
-| Chandigarh                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/chandigarh.geojson) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/chandigarh.geojson) |
+| Chandigarh                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/chandigarh.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/chandigarh.geojson) |
 | Dadra & Nagar Haveli and Daman & Diu | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/dnh-and-dd.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/dnh-and-dd.geojson) |
-| Delhi                                       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/delhi.geojson) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/delhi.geojson) |
+| Delhi                                       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/delhi.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/delhi.geojson) |
 | Jammu and Kashmir | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/jammu-and-kashmir.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/jammu-and-kashmir.geojson) |
 | Ladakh | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/ladakh.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/ladakh.geojson)|
-| Lakshadweep                                 | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/lakshadweep.geojson) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/lakshadweep.geojson) |
-| Puducherry                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/puducherry.geojson) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/puducherry.geojson) |
+| Lakshadweep                                 | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/lakshadweep.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/lakshadweep.geojson) |
+| Puducherry                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/topojson/states/puducherry.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@2884453/geojson/states/puducherry.geojson) |
 
 ## Disclaimer
 
