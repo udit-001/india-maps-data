@@ -2,7 +2,7 @@
 
 Out of date: 28 of 36 states. Checked 2026-12-30 against igod.gov.in.
 
-19 states are missing or have extra districts. 9 more states use old district names.
+18 states are missing or have extra districts. 10 more states use old district names.
 
 ## Missing districts
 
@@ -14,13 +14,13 @@ Out of date: 28 of 36 states. Checked 2026-12-30 against igod.gov.in.
 | Nagaland | 11 | 17 |
 | Madhya Pradesh | 52 | 55 |
 
-Other 14 states: see [district-status.json](district-status.json).
+Other 13 states: see [district-status.json](district-status.json).
 
 ## Old district names
 
 - Andaman and Nicobar Islands: ours "South Andaman", official "South Andamans"
+- Assam: 3 names differ
 - Bihar: 3 names differ
 - Gujarat: 6 names differ
-- Jharkhand: 2 names differ
 
 All affected states: [district-status.json](district-status.json).

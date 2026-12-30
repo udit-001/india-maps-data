@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:38:59.139Z",
+  "generated_at": "2026-12-30T07:46:36.170Z",
   "source": "igod.gov.in (Integrated Government Online Directory)",
   "source_url": "https://igod.gov.in/sg/district/states",
   "overall": "outdated",
@@ -13,12 +13,12 @@
   "states_total": 36,
   "states_outdated": 28,
   "states_up_to_date": 8,
-  "states_count_outdated": 19,
+  "states_count_outdated": 18,
   "states_name_outdated": 28,
   "states_with_name_differences": 28,
-  "states_name_only_outdated": 9,
+  "states_name_only_outdated": 10,
   "igod_total_districts": 790,
-  "repo_total_districts": 749,
+  "repo_total_districts": 751,
   "states": [
     {
       "state": "Andaman and Nicobar Islands",
@@ -76,24 +76,20 @@
     {
       "state": "Assam",
       "slug": "assam",
-      "repo_count": 33,
+      "repo_count": 35,
       "igod_count": 35,
-      "count_match": false,
+      "count_match": true,
       "status": "outdated",
       "names_match": false,
       "missing": [
-        "Bajali",
         "Kamrup Metro",
-        "Marigaon",
         "South Salmara Mancachar",
-        "Sribhumi",
-        "Tamulpur"
+        "Sribhumi"
       ],
       "extra": [
-        "Morigaon",
         "Kamrup Metropolitan",
         "Karimganj",
-        "South Salmara Mankachar"
+        "South Salmara-Mankachar"
       ]
     },
     {
