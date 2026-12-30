@@ -9,41 +9,41 @@ In the sections below, you'll find direct CDN links to both TopoJSON and GeoJSON
 
 ## All India Maps
 
-- TopoJSON : [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/india.json)
-- GeoJSON : [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/india.geojson)
+- TopoJSON : [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/india.json)
+- GeoJSON : [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/india.geojson)
 
 ## States
 
 | State             | TopoJSON                                                                                       | GeoJSON                                                                                       |
 |-------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| Andhra Pradesh    | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/andhra-pradesh.json)     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/andhra-pradesh.geojson)   |
-| Arunachal Pradesh | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/arunachal-pradesh.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/arunachal-pradesh.geojson)|
-| Assam             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/assam.json)              | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/assam.geojson)           |
-| Bihar             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/bihar.json)              | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/bihar.geojson)           |
-| Chhattisgarh      | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/chhattisgarh.json)       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/chhattisgarh.geojson)    |
-| Goa               | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/goa.json)                | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/goa.geojson)             |
-| Gujarat           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/gujarat.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/gujarat.geojson)         |
-| Haryana           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/haryana.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/haryana.geojson)         |
-| Himachal Pradesh  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/himachal-pradesh.json)   | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/himachal-pradesh.geojson)|
-| Jharkhand         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/jharkhand.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/jharkhand.geojson)       |
-| Karnataka         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/karnataka.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/karnataka.geojson)       |
-| Kerala            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/kerala.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/kerala.geojson)          |
-| Madhya Pradesh    | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/madhya-pradesh.json)     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/madhya-pradesh.geojson) |
-| Maharashtra       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/maharashtra.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/maharashtra.geojson)    |
-| Manipur           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/manipur.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/manipur.geojson)        |
-| Meghalaya         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/meghalaya.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/meghalaya.geojson)      |
-| Mizoram           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/mizoram.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/mizoram.geojson)        |
-| Nagaland          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/nagaland.json)           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/nagaland.geojson)       |
-| Odisha            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/odisha.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/odisha.geojson)         |
-| Punjab            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/punjab.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/punjab.geojson)         |
-| Rajasthan         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/rajasthan.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/rajasthan.geojson)      |
-| Sikkim            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/sikkim.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/sikkim.geojson)         |
-| Tamil Nadu        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/tamil-nadu.json)         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/tamil-nadu.geojson)     |
-| Telangana         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/telangana.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/telangana.geojson)      |
-| Tripura           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/tripura.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/tripura.geojson)        |
-| Uttarakhand       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/uttarakhand.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/uttarakhand.geojson)    |
-| Uttar Pradesh     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/uttar-pradesh.json)      | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/uttar-pradesh.geojson)  |
-| West Bengal       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/west-bengal.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/west-bengal.geojson)    |
+| Andhra Pradesh    | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/andhra-pradesh.json)     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/andhra-pradesh.geojson)   |
+| Arunachal Pradesh | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/arunachal-pradesh.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/arunachal-pradesh.geojson)|
+| Assam             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/assam.json)              | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/assam.geojson)           |
+| Bihar             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/bihar.json)              | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/bihar.geojson)           |
+| Chhattisgarh      | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/chhattisgarh.json)       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/chhattisgarh.geojson)    |
+| Goa               | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/goa.json)                | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/goa.geojson)             |
+| Gujarat           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/gujarat.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/gujarat.geojson)         |
+| Haryana           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/haryana.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/haryana.geojson)         |
+| Himachal Pradesh  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/himachal-pradesh.json)   | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/himachal-pradesh.geojson)|
+| Jharkhand         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/jharkhand.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/jharkhand.geojson)       |
+| Karnataka         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/karnataka.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/karnataka.geojson)       |
+| Kerala            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/kerala.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/kerala.geojson)          |
+| Madhya Pradesh    | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/madhya-pradesh.json)     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/madhya-pradesh.geojson) |
+| Maharashtra       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/maharashtra.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/maharashtra.geojson)    |
+| Manipur           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/manipur.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/manipur.geojson)        |
+| Meghalaya         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/meghalaya.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/meghalaya.geojson)      |
+| Mizoram           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/mizoram.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/mizoram.geojson)        |
+| Nagaland          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/nagaland.json)           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/nagaland.geojson)       |
+| Odisha            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/odisha.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/odisha.geojson)         |
+| Punjab            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/punjab.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/punjab.geojson)         |
+| Rajasthan         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/rajasthan.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/rajasthan.geojson)      |
+| Sikkim            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/sikkim.json)             | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/sikkim.geojson)         |
+| Tamil Nadu        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/tamil-nadu.json)         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/tamil-nadu.geojson)     |
+| Telangana         | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/telangana.json)          | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/telangana.geojson)      |
+| Tripura           | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/tripura.json)            | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/tripura.geojson)        |
+| Uttarakhand       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/uttarakhand.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/uttarakhand.geojson)    |
+| Uttar Pradesh     | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/uttar-pradesh.json)      | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/uttar-pradesh.geojson)  |
+| West Bengal       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/west-bengal.json)        | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/west-bengal.geojson)    |
 
 
 
@@ -53,14 +53,14 @@ In the sections below, you'll find direct CDN links to both TopoJSON and GeoJSON
 
 | State                                       | TopoJSON | GeoJSON |
 |---------------------------------------------|----------|---------|
-| Andaman and Nicobar Islands                | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/andaman-and-nicobar-islands.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/andaman-and-nicobar-islands.geojson) |
-| Chandigarh                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/chandigarh.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/chandigarh.geojson) |
-| Dadra & Nagar Haveli and Daman & Diu | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/dnh-and-dd.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/dnh-and-dd.geojson) |
-| Delhi                                       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/delhi.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/delhi.geojson) |
-| Jammu and Kashmir | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/jammu-and-kashmir.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/jammu-and-kashmir.geojson) |
-| Ladakh | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/ladakh.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/ladakh.geojson)|
-| Lakshadweep                                 | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/lakshadweep.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/lakshadweep.geojson) |
-| Puducherry                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/topojson/states/puducherry.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@d43d25d/geojson/states/puducherry.geojson) |
+| Andaman and Nicobar Islands                | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/andaman-and-nicobar-islands.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/andaman-and-nicobar-islands.geojson) |
+| Chandigarh                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/chandigarh.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/chandigarh.geojson) |
+| Dadra & Nagar Haveli and Daman & Diu | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/dnh-and-dd.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/dnh-and-dd.geojson) |
+| Delhi                                       | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/delhi.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/delhi.geojson) |
+| Jammu and Kashmir | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/jammu-and-kashmir.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/jammu-and-kashmir.geojson) |
+| Ladakh | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/ladakh.json)  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/ladakh.geojson)|
+| Lakshadweep                                 | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/lakshadweep.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/lakshadweep.geojson) |
+| Puducherry                                  | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/topojson/states/puducherry.json) | [Link](https://cdn.jsdelivr.net/gh/udit-001/india-maps-data@cbfd4e5/geojson/states/puducherry.geojson) |
 
 ## Disclaimer
 
