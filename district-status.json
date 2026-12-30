@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:15:53.317Z",
+  "generated_at": "2026-12-30T06:24:45.717Z",
   "source": "igod.gov.in (Integrated Government Online Directory)",
   "source_url": "https://igod.gov.in/sg/district/states",
   "overall": "outdated",
@@ -11,9 +11,12 @@
     "extra_in_igod": []
   },
   "states_total": 36,
-  "states_outdated": 20,
-  "states_up_to_date": 16,
+  "states_outdated": 29,
+  "states_up_to_date": 7,
+  "states_count_outdated": 20,
+  "states_name_outdated": 29,
   "states_with_name_differences": 29,
+  "states_name_only_outdated": 9,
   "igod_total_districts": 790,
   "repo_total_districts": 737,
   "states": [
@@ -23,7 +26,7 @@
       "repo_count": 3,
       "igod_count": 3,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "South Andamans"
@@ -99,7 +102,7 @@
       "repo_count": 38,
       "igod_count": 38,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Kaimur (Bhabua)",
@@ -209,7 +212,7 @@
       "repo_count": 34,
       "igod_count": 34,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Arvalli",
@@ -277,7 +280,7 @@
       "repo_count": 24,
       "igod_count": 24,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "East Singhbum",
@@ -344,7 +347,7 @@
       "repo_count": 1,
       "igod_count": 1,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Lakshadweep District"
@@ -461,7 +464,7 @@
       "repo_count": 30,
       "igod_count": 30,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Anugola",
@@ -582,7 +585,7 @@
       "repo_count": 33,
       "igod_count": 33,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Hanumakonda",
@@ -605,7 +608,7 @@
       "repo_count": 8,
       "igod_count": 8,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Sepahijala",
@@ -622,7 +625,7 @@
       "repo_count": 75,
       "igod_count": 75,
       "count_match": true,
-      "status": "up-to-date",
+      "status": "outdated",
       "names_match": false,
       "missing": [
         "Kheri",
