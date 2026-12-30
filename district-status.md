@@ -14,7 +14,7 @@ Out of date: 29 of 36 states. Checked 2026-12-30 against igod.gov.in.
 | Ladakh | 2 | 8 |
 | Nagaland | 11 | 17 |
 
-Other 15 states: see `district-status.json`.
+Other 15 states: see [district-status.json](district-status.json).
 
 ## Old district names
 
@@ -23,4 +23,4 @@ Other 15 states: see `district-status.json`.
 - Gujarat: 6 names differ
 - Jharkhand: 2 names differ
 
-All affected states: `district-status.json`.
+All affected states: [district-status.json](district-status.json).
