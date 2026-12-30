@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:46:36.170Z",
+  "generated_at": "2026-12-30T08:53:14.705Z",
   "source": "igod.gov.in (Integrated Government Online Directory)",
   "source_url": "https://igod.gov.in/sg/district/states",
   "overall": "outdated",
@@ -11,14 +11,14 @@
     "extra_in_igod": []
   },
   "states_total": 36,
-  "states_outdated": 28,
-  "states_up_to_date": 8,
-  "states_count_outdated": 18,
-  "states_name_outdated": 28,
-  "states_with_name_differences": 28,
+  "states_outdated": 27,
+  "states_up_to_date": 9,
+  "states_count_outdated": 17,
+  "states_name_outdated": 27,
+  "states_with_name_differences": 27,
   "states_name_only_outdated": 10,
   "igod_total_districts": 790,
-  "repo_total_districts": 751,
+  "repo_total_districts": 752,
   "states": [
     {
       "state": "Andaman and Nicobar Islands",
@@ -176,14 +176,12 @@
     {
       "state": "Goa",
       "slug": "goa",
-      "repo_count": 2,
+      "repo_count": 3,
       "igod_count": 3,
-      "count_match": false,
-      "status": "outdated",
-      "names_match": false,
-      "missing": [
-        "Kushavati"
-      ],
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
       "extra": []
     },
     {

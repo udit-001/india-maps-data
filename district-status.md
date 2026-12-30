@@ -1,8 +1,8 @@
 # District map status
 
-Out of date: 28 of 36 states. Checked 2026-12-30 against igod.gov.in.
+Out of date: 27 of 36 states. Checked 2026-12-30 against igod.gov.in.
 
-18 states are missing or have extra districts. 10 more states use old district names.
+17 states are missing or have extra districts. 10 more states use old district names.
 
 ## Missing districts
 
@@ -14,7 +14,7 @@ Out of date: 28 of 36 states. Checked 2026-12-30 against igod.gov.in.
 | Nagaland | 11 | 17 |
 | Madhya Pradesh | 52 | 55 |
 
-Other 13 states: see [district-status.json](district-status.json).
+Other 12 states: see [district-status.json](district-status.json).
 
 ## Old district names
 
