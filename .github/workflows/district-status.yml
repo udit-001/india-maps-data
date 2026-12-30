@@ -1,0 +1,57 @@
+name: District data status
+
+# Compares our state GeoJSON district lists against the live IGOD district
+# directory (igod.gov.in) and publishes:
+#   - district-status.json  per-state count/name drift report
+#   - district-badge.json   shields.io endpoint badge for README
+# Both live on the orphan `data` branch (same pattern as pi-zen). Main is never
+# modified; users get a current up-to-date/outdated signal via the README badge.
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # weekly, Monday 06:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/district-status.mjs"
+      - "scripts/district-status.test.mjs"
+      - "state-list.json"
+      - "geojson/states/*.geojson"
+
+permissions:
+  contents: write
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Test district status script
+        run: node --test scripts/district-status.test.mjs
+
+      - name: Compute district status
+        run: node scripts/district-status.mjs --out "$RUNNER_TEMP"
+
+      - name: Publish status to data branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if git fetch origin data:data; then
+            git checkout data
+          else
+            git checkout --orphan data
+            git rm -rf . 2>/dev/null || true
+          fi
+          cp "$RUNNER_TEMP/district-status.json" "$RUNNER_TEMP/district-badge.json" .
+          git add district-status.json district-badge.json
+          if git diff --cached --quiet; then
+            echo "Status unchanged — skipping commit"
+            exit 0
+          fi
+          git commit -m "chore: update district status [skip ci]"
+          git push origin data
+          echo "Pushed district status to data branch"

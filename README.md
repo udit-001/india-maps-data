@@ -1,4 +1,7 @@
 # India Maps
+
+[![District data](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fudit-001%2Findia-maps-data%2Fdata%2Fdistrict-badge.json)](https://github.com/udit-001/india-maps-data/blob/data/district-status.json)
+
 This repository is a collection of detailed maps showcasing India's geographical data. It includes both GeoJSON and TopoJSON formats, providing whole-country maps as well as individual state maps with district-level boundaries.
 
 You can view all the maps interactively before using them at [indiamaps.netlify.app](https://indiamaps.netlify.app).
