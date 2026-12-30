@@ -1,0 +1,659 @@
+{
+  "generated_at": "2026-12-30T06:15:53.317Z",
+  "source": "igod.gov.in (Integrated Government Online Directory)",
+  "source_url": "https://igod.gov.in/sg/district/states",
+  "overall": "outdated",
+  "state_list": {
+    "match": true,
+    "repo_total": 36,
+    "igod_total": 36,
+    "missing_from_igod": [],
+    "extra_in_igod": []
+  },
+  "states_total": 36,
+  "states_outdated": 20,
+  "states_up_to_date": 16,
+  "states_with_name_differences": 29,
+  "igod_total_districts": 790,
+  "repo_total_districts": 737,
+  "states": [
+    {
+      "state": "Andaman and Nicobar Islands",
+      "slug": "andaman-and-nicobar-islands",
+      "repo_count": 3,
+      "igod_count": 3,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "South Andamans"
+      ],
+      "extra": [
+        "South Andaman"
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "slug": "andhra-pradesh",
+      "repo_count": 26,
+      "igod_count": 28,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Ananthapuramu",
+        "Dr. B.R. Ambedkar Konaseema",
+        "Markapuram",
+        "Polavaram",
+        "Y.S.R. Kadapa"
+      ],
+      "extra": [
+        "YSR",
+        "Anantapuramu",
+        "Konaseema"
+      ]
+    },
+    {
+      "state": "Arunachal Pradesh",
+      "slug": "arunachal-pradesh",
+      "repo_count": 25,
+      "igod_count": 27,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Bichom",
+        "Dibang Valley",
+        "Keyi Panyor"
+      ],
+      "extra": [
+        "Upper Dibang Valley"
+      ]
+    },
+    {
+      "state": "Assam",
+      "slug": "assam",
+      "repo_count": 33,
+      "igod_count": 35,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Bajali",
+        "Kamrup Metro",
+        "Marigaon",
+        "South Salmara Mancachar",
+        "Sribhumi",
+        "Tamulpur"
+      ],
+      "extra": [
+        "Morigaon",
+        "Kamrup Metropolitan",
+        "Karimganj",
+        "South Salmara Mankachar"
+      ]
+    },
+    {
+      "state": "Bihar",
+      "slug": "bihar",
+      "repo_count": 38,
+      "igod_count": 38,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Kaimur (Bhabua)",
+        "Pashchim Champaran",
+        "Purbi Champaran"
+      ],
+      "extra": [
+        "West Champaran",
+        "East Champaran",
+        "Kaimur"
+      ]
+    },
+    {
+      "state": "Chandigarh",
+      "slug": "chandigarh",
+      "repo_count": 1,
+      "igod_count": 1,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "Chhattisgarh",
+      "slug": "chhattisgarh",
+      "repo_count": 27,
+      "igod_count": 33,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Balodabazar-Bhatapara",
+        "Balrampur-Ramanujganj",
+        "Bemetara",
+        "Gariyaband",
+        "Gaurela-Pendra-Marwahi",
+        "Khairagarh-Chhuikhadan-Gandai",
+        "Korea",
+        "Manendragarh-Chirmiri-Bharatpur(M C B)",
+        "Mohla-Manpur-Ambagarh Chouki",
+        "Sakti",
+        "Sarangarh-Bilaigarh"
+      ],
+      "extra": [
+        "Gariaband",
+        "Bametara",
+        "Baloda Bazar",
+        "Koriya",
+        "Balrampur"
+      ]
+    },
+    {
+      "state": "Delhi",
+      "slug": "delhi",
+      "repo_count": 1,
+      "igod_count": 13,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Central",
+        "Central North",
+        "East",
+        "New Delhi",
+        "North",
+        "North East",
+        "North West",
+        "Old Delhi",
+        "Outer North",
+        "South",
+        "South East",
+        "South West",
+        "West"
+      ],
+      "extra": [
+        "Delhi"
+      ]
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "slug": "dnh-and-dd",
+      "repo_count": 3,
+      "igod_count": 3,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "Goa",
+      "slug": "goa",
+      "repo_count": 2,
+      "igod_count": 3,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Kushavati"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Gujarat",
+      "slug": "gujarat",
+      "repo_count": 34,
+      "igod_count": 34,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Arvalli",
+        "Chhotaudepur",
+        "Dangs",
+        "Kachchh",
+        "Mahesana",
+        "Panch Mahals"
+      ],
+      "extra": [
+        "Dang",
+        "Chhota Udaipur",
+        "Mehsana",
+        "Panchmahal",
+        "Aravalli",
+        "Kutch"
+      ]
+    },
+    {
+      "state": "Haryana",
+      "slug": "haryana",
+      "repo_count": 22,
+      "igod_count": 23,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Hansi"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Himachal Pradesh",
+      "slug": "himachal-pradesh",
+      "repo_count": 12,
+      "igod_count": 12,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "Jammu and Kashmir",
+      "slug": "jammu-and-kashmir",
+      "repo_count": 22,
+      "igod_count": 20,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Poonch",
+        "Shopian"
+      ],
+      "extra": [
+        "Punch",
+        "Shopiyan",
+        "Muzaffarabad",
+        "Mirpur"
+      ]
+    },
+    {
+      "state": "Jharkhand",
+      "slug": "jharkhand",
+      "repo_count": 24,
+      "igod_count": 24,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "East Singhbum",
+        "Sahebganj"
+      ],
+      "extra": [
+        "Sahibganj",
+        "East Singhbhum"
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "slug": "karnataka",
+      "repo_count": 30,
+      "igod_count": 31,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Bengaluru South",
+        "Chamarajanagar",
+        "Vijayanagara"
+      ],
+      "extra": [
+        "Chamarajanagara",
+        "Ramanagara"
+      ]
+    },
+    {
+      "state": "Kerala",
+      "slug": "kerala",
+      "repo_count": 14,
+      "igod_count": 14,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "Ladakh",
+      "slug": "ladakh",
+      "repo_count": 2,
+      "igod_count": 8,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Changthang",
+        "Drass",
+        "Leh Ladakh",
+        "Nubra",
+        "Sankoo",
+        "Sham",
+        "Zanskar"
+      ],
+      "extra": [
+        "Leh"
+      ]
+    },
+    {
+      "state": "Lakshadweep",
+      "slug": "lakshadweep",
+      "repo_count": 1,
+      "igod_count": 1,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Lakshadweep District"
+      ],
+      "extra": [
+        "Lakshadweep"
+      ]
+    },
+    {
+      "state": "Madhya Pradesh",
+      "slug": "madhya-pradesh",
+      "repo_count": 52,
+      "igod_count": 55,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Khandwa (East Nimar)",
+        "Khargone (West Nimar)",
+        "Maihar",
+        "MAUGANJ",
+        "Narmadapuram",
+        "Narsimhapur",
+        "Pandhurna"
+      ],
+      "extra": [
+        "Khargone",
+        "Khandwa",
+        "Narsinghpur",
+        "Hoshangabad"
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "slug": "maharashtra",
+      "repo_count": 35,
+      "igod_count": 36,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Ahilyanagar",
+        "Chhatrapati Sambhajinagar",
+        "Dharashiv",
+        "Mumbai Suburban"
+      ],
+      "extra": [
+        "Ahmednagar",
+        "Osmanabad",
+        "Aurangabad"
+      ]
+    },
+    {
+      "state": "Manipur",
+      "slug": "manipur",
+      "repo_count": 16,
+      "igod_count": 16,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "Meghalaya",
+      "slug": "meghalaya",
+      "repo_count": 11,
+      "igod_count": 12,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Eastern West Khasi Hills"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Mizoram",
+      "slug": "mizoram",
+      "repo_count": 10,
+      "igod_count": 11,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Saitual",
+        "Siaha"
+      ],
+      "extra": [
+        "Saiha"
+      ]
+    },
+    {
+      "state": "Nagaland",
+      "slug": "nagaland",
+      "repo_count": 11,
+      "igod_count": 17,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Chumoukedima",
+        "Meluri",
+        "Niuland",
+        "Noklak",
+        "Shamator",
+        "Tseminyu"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Odisha",
+      "slug": "odisha",
+      "repo_count": 30,
+      "igod_count": 30,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Anugola",
+        "Baleshwar",
+        "Baragada",
+        "Debagada",
+        "Jagatsinghapur",
+        "Kandhamala",
+        "Kataka",
+        "Kendrapada",
+        "Nabarangpur",
+        "Nayagada",
+        "Sundaragada"
+      ],
+      "extra": [
+        "Cuttack",
+        "Kandhamal",
+        "Nayagarh",
+        "Jagatsinghpur",
+        "Nabarangapur",
+        "Angul",
+        "Kendrapara",
+        "Sundargarh",
+        "Balasore",
+        "Bargarh",
+        "Deogarh"
+      ]
+    },
+    {
+      "state": "Puducherry",
+      "slug": "puducherry",
+      "repo_count": 4,
+      "igod_count": 2,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [],
+      "extra": [
+        "Mahe",
+        "Yanam"
+      ]
+    },
+    {
+      "state": "Punjab",
+      "slug": "punjab",
+      "repo_count": 22,
+      "igod_count": 23,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Malerkotla"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Rajasthan",
+      "slug": "rajasthan",
+      "repo_count": 33,
+      "igod_count": 41,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Balotra",
+        "Beawar",
+        "Deeg",
+        "Didwana-Kuchaman",
+        "Khairthal-Tijara",
+        "Kotputli-Behror",
+        "Phalodi",
+        "Salumbar"
+      ],
+      "extra": []
+    },
+    {
+      "state": "Sikkim",
+      "slug": "sikkim",
+      "repo_count": 4,
+      "igod_count": 6,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Gangtok",
+        "Gyalshing",
+        "Mangan",
+        "Namchi",
+        "Pakyong",
+        "Soreng"
+      ],
+      "extra": [
+        "North Sikkim",
+        "West Sikkim",
+        "South Sikkim",
+        "East Sikkim"
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "slug": "tamil-nadu",
+      "repo_count": 37,
+      "igod_count": 38,
+      "count_match": false,
+      "status": "outdated",
+      "names_match": false,
+      "missing": [
+        "Kanniyakumari",
+        "Mayiladuthurai"
+      ],
+      "extra": [
+        "Kanyakumari"
+      ]
+    },
+    {
+      "state": "Telangana",
+      "slug": "telangana",
+      "repo_count": 33,
+      "igod_count": 33,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Hanumakonda",
+        "Jagitial",
+        "Jangoan",
+        "Kumuram Bheem Asifabad",
+        "Warangal"
+      ],
+      "extra": [
+        "Jagtial",
+        "Jangaon",
+        "Komaram Bheem",
+        "Warangal Rural",
+        "Warangal Urban"
+      ]
+    },
+    {
+      "state": "Tripura",
+      "slug": "tripura",
+      "repo_count": 8,
+      "igod_count": 8,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Sepahijala",
+        "Unakoti"
+      ],
+      "extra": [
+        "Sipahijala",
+        "Unokoti"
+      ]
+    },
+    {
+      "state": "Uttar Pradesh",
+      "slug": "uttar-pradesh",
+      "repo_count": 75,
+      "igod_count": 75,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": false,
+      "missing": [
+        "Kheri",
+        "Mahrajganj"
+      ],
+      "extra": [
+        "Lakhimpur Kheri",
+        "Maharajganj"
+      ]
+    },
+    {
+      "state": "Uttarakhand",
+      "slug": "uttarakhand",
+      "repo_count": 13,
+      "igod_count": 13,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    },
+    {
+      "state": "West Bengal",
+      "slug": "west-bengal",
+      "repo_count": 23,
+      "igod_count": 23,
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
+    }
+  ]
+}
