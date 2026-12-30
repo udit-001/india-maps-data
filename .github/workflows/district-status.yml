@@ -4,6 +4,7 @@ name: District data status
 # directory (igod.gov.in) and publishes:
 #   - district-status.json  per-state count/name drift report
 #   - district-badge.json   shields.io endpoint badge for README
+#   - district-status.md    short human-readable status page (badge target)
 # Both live on the orphan `data` branch (same pattern as pi-zen). Main is never
 # modified; users get a current up-to-date/outdated signal via the README badge.
 on:
@@ -46,8 +47,8 @@ jobs:
             git checkout --orphan data
             git rm -rf . 2>/dev/null || true
           fi
-          cp "$RUNNER_TEMP/district-status.json" "$RUNNER_TEMP/district-badge.json" .
-          git add district-status.json district-badge.json
+          cp "$RUNNER_TEMP/district-status.json" "$RUNNER_TEMP/district-badge.json" "$RUNNER_TEMP/district-status.md" .
+          git add district-status.json district-badge.json district-status.md
           if git diff --cached --quiet; then
             echo "Status unchanged — skipping commit"
             exit 0

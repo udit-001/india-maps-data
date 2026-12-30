@@ -72,7 +72,7 @@ test("flags count mismatch per state and uses count difference for the badge", a
     [SU_URL]: row("Gamma"),
   });
 
-  const { status, badge } = await buildDistrictStatus({
+  const { status, badge, markdown } = await buildDistrictStatus({
     fetchText,
     repoRoot,
     now: () => new Date("2026-12-30T00:00:00Z"),
@@ -101,6 +101,8 @@ test("flags count mismatch per state and uses count difference for the badge", a
 
   assert.equal(badge.color, "orange");
   assert.equal(badge.message, "outdated (1/2 states)");
+  assert.match(markdown, /Out of date: 1 of 2 states/);
+  assert.match(markdown, /\| Test State \| 2 \| 3 \|/);
   assert.ok(fetchText.calls.includes("https://igod.gov.in/sg/TS/E042/organizations_more/2/5"));
 });
 
@@ -176,4 +178,25 @@ test("flags a state-list mismatch even when district counts match", async () => 
   assert.equal(status.states_outdated, 0);
   assert.equal(badge.message, "state list outdated");
   assert.equal(badge.color, "orange");
+});
+
+test("marks a state outdated when only district names differ", async () => {
+  const repoRoot = fixtureRepo({
+    testStateDistricts: ["Alpha", "Beta"],
+    smallUtDistricts: ["Gamma"],
+  });
+  const fetchText = fakeFetch({
+    "https://igod.gov.in/sg/district/states": STATES_HTML,
+    [TS_URL]: row("Alpha") + row("Gamma"),
+    [SU_URL]: row("Gamma"),
+  });
+
+  const { status, badge, markdown } = await buildDistrictStatus({ fetchText, repoRoot });
+
+  assert.equal(status.overall, "outdated");
+  assert.equal(status.states_outdated, 1);
+  assert.equal(status.states_count_outdated, 0);
+  assert.equal(status.states_name_only_outdated, 1);
+  assert.equal(badge.message, "outdated (1/2 states)");
+  assert.match(markdown, /Old district names/);
 });

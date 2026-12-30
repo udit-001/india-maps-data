@@ -145,6 +145,62 @@ function repoStateDistricts(repoRoot, stateList) {
   });
 }
 
+function renderStatusMarkdown(status) {
+  const date = status.generated_at.slice(0, 10);
+  const lines = [
+    "# District map status",
+    "",
+    `Out of date: ${status.states_outdated} of ${status.states_total} states. Checked ${date} against igod.gov.in.`,
+    "",
+    `${status.states_count_outdated} states are missing or have extra districts. ${status.states_name_only_outdated} more states use old district names.`,
+    "",
+  ];
+
+  const countRows = status.states
+    .filter((s) => !s.count_match)
+    .sort((a, b) => Math.abs((b.igod_count ?? 0) - b.repo_count) - Math.abs((a.igod_count ?? 0) - a.repo_count));
+  if (countRows.length) {
+    lines.push("## Missing districts", "", "| State | Ours | Official |", "|---|---:|---:|");
+    for (const s of countRows.slice(0, 5)) {
+      lines.push(`| ${s.state} | ${s.repo_count} | ${s.igod_count ?? "?"} |`);
+    }
+    lines.push("");
+    if (countRows.length > 5) {
+      lines.push(`Other ${countRows.length - 5} states: see \`district-status.json\`.`, "");
+    } else {
+      lines.push("Full list: `district-status.json`.", "");
+    }
+  }
+
+  const nameRows = status.states.filter((s) => s.count_match && !s.names_match);
+  if (nameRows.length) {
+    lines.push("## Old district names", "");
+    for (const s of nameRows.slice(0, 4)) {
+      if (s.extra.length === 1 && s.missing.length === 1) {
+        lines.push(`- ${s.state}: ours "${s.extra[0]}", official "${s.missing[0]}"`);
+      } else {
+        const n = Math.max(s.extra.length, s.missing.length);
+        lines.push(`- ${s.state}: ${n} names differ`);
+      }
+    }
+    lines.push("");
+    lines.push(`All affected states: \`district-status.json\`.`, "");
+  }
+
+  if (!status.state_list.match) {
+    lines.push("## State list", "");
+    if (status.state_list.missing_from_igod.length) {
+      lines.push(`Missing from igod: ${status.state_list.missing_from_igod.join(", ")}`);
+    }
+    if (status.state_list.extra_in_igod.length) {
+      lines.push(`Extra in igod: ${status.state_list.extra_in_igod.join(", ")}`);
+    }
+    lines.push("");
+  }
+
+  return lines.join("\n").trimEnd() + "\n";
+}
+
 /**
  * Deep module entry point: fetch live IGOD directory, compare with our repo,
  * return both the detailed report and shields.io badge payload.
@@ -201,8 +257,10 @@ export async function buildDistrictStatus({
     .map((s) => s.name);
   const stateListMatch = extraInIgod.length === 0 && missingFromIgod.length === 0;
 
-  const outdated = states.filter((s) => !s.count_match);
-  const namesOutdated = states.filter((s) => !s.names_match);
+  const countOutdated = states.filter((s) => !s.count_match);
+  const nameOutdated = states.filter((s) => !s.names_match);
+  const nameOnlyOutdated = states.filter((s) => s.count_match && !s.names_match);
+  const outdated = states.filter((s) => !s.count_match || !s.names_match);
   const igodTotal = states.reduce((n, s) => n + (s.igod_count ?? 0), 0);
   const repoTotal = states.reduce((n, s) => n + s.repo_count, 0);
   const isOutdated = outdated.length > 0 || !stateListMatch;
@@ -233,19 +291,28 @@ export async function buildDistrictStatus({
     states_total: states.length,
     states_outdated: outdated.length,
     states_up_to_date: states.length - outdated.length,
-    states_with_name_differences: namesOutdated.length,
+    states_count_outdated: countOutdated.length,
+    states_name_outdated: nameOutdated.length,
+    states_with_name_differences: nameOutdated.length,
+    states_name_only_outdated: nameOnlyOutdated.length,
     igod_total_districts: igodTotal,
     repo_total_districts: repoTotal,
     states,
   };
+  status.states = status.states.map((s) => ({
+    ...s,
+    status: s.count_match && s.names_match ? "up-to-date" : "outdated",
+  }));
 
-  return { status, badge };
+  const markdown = renderStatusMarkdown(status);
+
+  return { status, badge, markdown };
 }
 
 async function main(argv) {
   const outIndex = argv.indexOf("--out");
   const outDir = outIndex >= 0 && argv[outIndex + 1] ? argv[outIndex + 1] : ROOT;
-  const { status, badge } = await buildDistrictStatus();
+  const { status, badge, markdown } = await buildDistrictStatus();
   fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(
     path.join(outDir, "district-status.json"),
@@ -255,6 +322,7 @@ async function main(argv) {
     path.join(outDir, "district-badge.json"),
     JSON.stringify(badge) + "\n",
   );
+  fs.writeFileSync(path.join(outDir, "district-status.md"), markdown);
   console.log(
     JSON.stringify({
       overall: status.overall,
