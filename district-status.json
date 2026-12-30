@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:27:57.201Z",
+  "generated_at": "2026-12-30T06:38:59.139Z",
   "source": "igod.gov.in (Integrated Government Online Directory)",
   "source_url": "https://igod.gov.in/sg/district/states",
   "overall": "outdated",
@@ -11,14 +11,14 @@
     "extra_in_igod": []
   },
   "states_total": 36,
-  "states_outdated": 29,
-  "states_up_to_date": 7,
-  "states_count_outdated": 20,
-  "states_name_outdated": 29,
-  "states_with_name_differences": 29,
+  "states_outdated": 28,
+  "states_up_to_date": 8,
+  "states_count_outdated": 19,
+  "states_name_outdated": 28,
+  "states_with_name_differences": 28,
   "states_name_only_outdated": 9,
   "igod_total_districts": 790,
-  "repo_total_districts": 737,
+  "repo_total_districts": 749,
   "states": [
     {
       "state": "Andaman and Nicobar Islands",
@@ -158,29 +158,13 @@
     {
       "state": "Delhi",
       "slug": "delhi",
-      "repo_count": 1,
+      "repo_count": 13,
       "igod_count": 13,
-      "count_match": false,
-      "status": "outdated",
-      "names_match": false,
-      "missing": [
-        "Central",
-        "Central North",
-        "East",
-        "New Delhi",
-        "North",
-        "North East",
-        "North West",
-        "Old Delhi",
-        "Outer North",
-        "South",
-        "South East",
-        "South West",
-        "West"
-      ],
-      "extra": [
-        "Delhi"
-      ]
+      "count_match": true,
+      "status": "up-to-date",
+      "names_match": true,
+      "missing": [],
+      "extra": []
     },
     {
       "state": "Dadra and Nagar Haveli and Daman and Diu",
